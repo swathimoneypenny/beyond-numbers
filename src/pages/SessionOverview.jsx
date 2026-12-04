@@ -99,7 +99,9 @@ export default function SessionOverview() {
         </div>
       </Band>
 
-      {/* Exercises — what you'll actually do */}
+      {/* Exercises — what you'll actually do. Skipped when a session lists none
+          (Session 4 Open Hours keeps its admin-only lab off the public overview). */}
+      {exerciseCount > 0 && (
       <Band bg={overview.objectives?.length > 0 ? 'sand' : 'white'}>
         <Head
           title="Hands-on exercises"
@@ -122,6 +124,7 @@ export default function SessionOverview() {
           ))}
         </div>
       </Band>
+      )}
 
       {/* CTA — auth aware. While the session is being restored, show a neutral
           state so returning signed-in users don't see a "sign in" flash. */}

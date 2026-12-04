@@ -51,19 +51,21 @@ export const sessions = [
     },
   },
   {
+    // Session 4 is now Open Hours Q&A (Dec 10). The old "Procedures &
+    // Implementation" Session 4 is preserved, unrouted, in
+    // data/session4Procedures.js + pages/Session4Procedures.jsx.
+    // PUBLIC data: must not name the SLA lab (secret until Damien OKs).
     number: '04',
     slug: 'session-4',
-    title: 'Procedures & Implementation',
-    subtitle:
-      'What must be documented, owned and tested so the work no longer depends on memory?',
-    description:
-      'Two working blocks, two hands-on exercises, one firm that runs without you.',
-    meta: ['90 min', '2 exercises'],
+    title: 'Open Hours Q&A',
+    subtitle: 'Bring your questions from the series to a live Q&A.',
+    description: 'A live Q&A to close the series.',
+    meta: ['Dec 10, 2026', 'Live Q&A'],
     framing: {
-      use: 'A policy-versus-procedure framework and a month-end reconciliation procedure template.',
+      use: 'Your questions from Sessions 1–3, answered live with Penny and Damien.',
       leaveWith:
-        'A drafted, peer-tested month-end reconciliation procedure, and a one-page Practice Decisions Roadmap that sequences your priorities into a focused 90-day plan.',
-      commitment: 'One documented procedure, and a sequenced 90-day roadmap.',
+        'Answers on the vision, pricing and protection work you started, and clear next steps for your firm.',
+      commitment: 'Bring one question you want answered, and your homework so far.',
     },
   },
 ]

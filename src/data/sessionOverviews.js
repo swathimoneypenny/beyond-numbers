@@ -5,7 +5,7 @@
 
      { tagline, objectives: [{k,v}]|null, topics: [string], exercises: [{tag,title,desc}] }
 
-   - objectives: sessions 3 & 4 have an objectives block; 1 & 2 don't (null).
+   - objectives: session 3 has an objectives block; 1, 2 & 4 don't (null).
    - topics: verbatim section headings (eyebrows) from each session's data.
    - exercises: every exercise the session defines (exercise1, exercise2, … in
      order) — tag (carries the duration) + title + the first available one-line
@@ -71,21 +71,17 @@ export const sessionOverviews = {
     ],
     exercises: toExercises(session3),
   },
+  // Open Hours Q&A. `exercises` is deliberately empty: the SLA lab is
+  // admin-only (session4.lab, not exercise1) and must not appear publicly —
+  // not even by name: no SLA / lab / Homework 4 wording in this block.
   'session-4': {
     tagline: session4.tagline,
-    objectives: toObjectives(session4),
+    objectives: null,
     topics: [
-      'Terminology: Workflow vs. Tasking',
-      'Terminology: Policy vs. Procedure',
-      'Why Procedures Are Essential for BOS',
-      'The Three Kinds of Procedures',
-      'The 7 Rules for Creating Procedures',
-      'The Playbook Structure (Whale.io Example)',
-      'AI Now Writes — and Maintains — Your Procedures',
-      'Controlling & Obtaining Source Documents',
-      'The Power of Mighty Search',
+      'Live Q&A with Penny and Damien',
+      'Questions from Sessions 1–3',
     ],
-    exercises: toExercises(session4),
+    exercises: [],
   },
 }
 
