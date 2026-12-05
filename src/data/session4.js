@@ -18,16 +18,16 @@ export const session4 = {
   date: 'December 10, 2026',
 
   description:
-    "The SLA is now Session 4 Homework 4, the SLA Scenario Lab. It follows the same layout as the other homework: tabbed steps, a sticky 'Your agreement' sidebar, a sample client, autosave, and copy and print buttons.",
+    "The SLA Scenario Lab works like the other homework: tabbed steps, a sticky 'Your agreement' sidebar, a sample client, autosave, and copy and print buttons.",
 
   steps: [
     {
       n: 'Step 1',
-      v: "Set your terms. Participants enter one client's numbers: contracted hours, monthly fee, the hourly rate for overage and clean-up, the day documents are due, how long the client has to review work, and the notice period. They tick services in scope and excluded, using the lists from your sample SLA. Then they mark which of 14 clauses they actually have in writing today.",
+      v: "Set your terms. Enter one client's numbers: contracted hours, monthly fee, the hourly rate for overage and clean-up, the day documents are due, how long the client has to review work, and the notice period. Tick the services in scope and excluded, using the sample SLA lists. Then mark which of the 14 clauses you actually have in writing today.",
     },
     {
       n: 'Step 2',
-      v: "Run the scenarios. There are 12 situations, each tied to a clause in your SLA. Examples: late source documents, 'can you just call my customers,' a month over the hours cap, 'just release the payment,' a hidden clean-up job, and a client trying to hire your offshore bookkeeper. For each one they decide who carries it and pick a move. The recommended answer then opens, showing the clause wording, or a warning if that clause isn't in their SLA.",
+      v: "Run the scenarios. Twelve situations, each tied to a clause in your SLA. Examples: late source documents, 'can you just call my customers,' a month over the hours cap, 'just release the payment,' a hidden clean-up job, and a client trying to hire your offshore bookkeeper. For each one, decide who carries it and pick a move. The recommended answer then opens, showing the clause wording, or a warning if that clause isn't in your SLA.",
     },
   ],
 
