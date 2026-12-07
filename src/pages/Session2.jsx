@@ -35,6 +35,41 @@ export default function Session2() {
 
       <SessionFraming framing={session.framing} />
 
+      {/* Workshop Recording — visible to every signed-in user (no role check).
+          Same as Session 1. Deliberately NOT wrapped in <Reveal>/<Head>: a
+          framer-motion transform over an iframe causes the scroll-repaint
+          (blank video) bug. The h2 reuses Head's classes statically instead. */}
+      <Band bg="deep" id="recording">
+        <h2 className="font-display text-[1.9rem] font-bold leading-[1.12] tracking-tight text-white sm:text-[2.4rem]">
+          Workshop Recording
+        </h2>
+        <div className="mt-4 flex items-center gap-1.5">
+          <span className="h-1.5 w-12 rounded-full bg-yellow" />
+          <span className="h-1.5 w-7 rounded-full bg-teal" />
+        </div>
+        <div
+          className="mt-8"
+          style={{
+            position: 'relative',
+            width: '100%',
+            paddingBottom: '56.25%' /* 16:9 */,
+            height: 0,
+            overflow: 'hidden',
+            borderRadius: '12px',
+            boxShadow: '0 8px 30px rgba(0,0,0,0.25)',
+          }}
+        >
+          <iframe
+            src="https://www.youtube.com/embed/qXx9434thGE"
+            title="Beyond Numbers — Session 2 Recording"
+            style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0 }}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      </Band>
+
       {/* ── Exercises / games first (moved to the top per stakeholder request).
           Exercise Jump Bar removed (redundant now). Three live interactive
           embeds, in homework order (HW1→HW3), alternating sand/white. ── */}
