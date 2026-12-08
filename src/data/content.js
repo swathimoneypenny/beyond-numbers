@@ -74,6 +74,32 @@ export const schedule = [
   },
 ]
 
+/* Sponsor Resources — tiles under the session cards on the Workshops page
+   (public). Each opens the sponsor's guide in a new tab. */
+export const sponsorResources = [
+  {
+    title: 'What Agentic AI Means for Your Firm',
+    sponsor: 'Bill',
+    url: 'https://www.bill.com/guides/ai-and-the-future-of-cas?utm_source=cpa-trendlines&utm_medium=sponsored-webinar&utm_campaign=202603-co-ac-apar-8413-ebook:aiandthefutureofcas',
+    blurb:
+      'How agentic AI is moving client advisory services from reactive data entry to proactive decision-making.',
+  },
+  {
+    title: 'From Fixed Fees to Mixed Fees',
+    sponsor: 'TwineApps',
+    url: 'https://twineapps.zoholandingpage.com.au/ebook_fixedfees/',
+    blurb:
+      'A practical guide for firms to protect margins, price technology properly and make repricing routine.',
+  },
+  {
+    title: 'Your Guide to Folder Structures That Work',
+    sponsor: 'SuiteFiles',
+    url: 'https://www.suitefiles.com/guide/folder-structures-vs-metadata/?utm_campaign=41987869-Evergreen-Inbound&utm_source=Beyond-the-numbers&utm_medium=event&utm_content=folder-structures-guide',
+    blurb:
+      'Folder structure templates, naming conventions and a step-by-step migration playbook for accounting firms.',
+  },
+]
+
 /* Hero bullet box — a short "what you get" summary of the new program. */
 export const heroBox = {
   title: 'What you get',

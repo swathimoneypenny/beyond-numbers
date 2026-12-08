@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
-import { Clock, PencilRuler } from 'lucide-react'
+import { Clock, PencilRuler, ArrowUpRight } from 'lucide-react'
 import Reveal from '../components/Reveal'
 import Button from '../components/Button'
 import CTABand from '../components/CTABand'
 import ParticleBackground from '../components/ParticleBackground'
 import SessionSchedule from '../components/SessionSchedule'
 import { workshops } from '../data/sessions'
-import { REGISTER_HREF, REGISTER_IS_EXTERNAL } from '../data/content'
+import { REGISTER_HREF, REGISTER_IS_EXTERNAL, sponsorResources } from '../data/content'
 
 const metaIcons = [Clock, PencilRuler]
 
@@ -126,6 +126,51 @@ export default function Workshops() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {workshops.map((s, i) => (
               <SessionCard key={s.slug} session={s} index={i} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== Sponsor Resources — directly under the session cards (public) =====
+          Static, no <Reveal> wrapper. Same card styling as SessionCard; the
+          whole tile is the link (new tab). Hover lift is on the tile only. */}
+      <section aria-labelledby="sponsor-resources" className="bg-sand py-20 sm:py-24">
+        <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
+          <h2
+            id="sponsor-resources"
+            className="font-display text-[1.9rem] font-bold leading-[1.12] tracking-tight text-navy sm:text-[2.4rem]"
+          >
+            Sponsor Resources
+          </h2>
+          <div className="mt-4 flex items-center gap-1.5">
+            <span className="h-1.5 w-12 rounded-full bg-yellow" />
+            <span className="h-1.5 w-7 rounded-full bg-teal" />
+          </div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {sponsorResources.map((r) => (
+              <a
+                key={r.url}
+                href={r.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex h-full flex-col rounded-2xl border border-line bg-white p-7 shadow-[0_14px_34px_-18px_rgba(61,15,82,0.3)] transition-all duration-300 hover:-translate-y-2 hover:border-teal/40 hover:shadow-[0_36px_60px_-28px_rgba(61,15,82,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal"
+              >
+                <span className="w-fit rounded-full bg-navy px-3 py-1 text-[0.7rem] font-bold uppercase tracking-[0.14em] text-white">
+                  {r.sponsor}
+                </span>
+                <h3 className="mt-4 font-display text-xl font-bold leading-snug text-navy">
+                  {r.title}
+                </h3>
+                <p className="mt-3 flex-1 text-[0.92rem] leading-relaxed text-ink/65">{r.blurb}</p>
+                <span className="mt-5 inline-flex items-center gap-1.5 border-t border-line pt-4 text-sm font-semibold text-teal">
+                  Read the guide
+                  <ArrowUpRight
+                    size={16}
+                    className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                  />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </span>
+              </a>
             ))}
           </div>
         </div>
