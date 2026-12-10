@@ -54,11 +54,11 @@ export const sessions = [
     // Session 4 is now Open Hours Q&A (Dec 10). The old "Procedures &
     // Implementation" Session 4 is preserved, unrouted, in
     // data/session4Procedures.js + pages/Session4Procedures.jsx.
-    // PUBLIC data: must not name the SLA lab (secret until Damien OKs).
+    // The SLA lab is approved (Dec 10), so it may be named here.
     number: '04',
     slug: 'session-4',
     title: 'Open Hours Q&A',
-    subtitle: 'Bring your questions from the series to a live Q&A.',
+    subtitle: 'A live Q&A to close the series — plus Homework 4: the SLA Scenario Lab.',
     description: 'A live Q&A to close the series.',
     meta: ['Dec 10, 2026', 'Live Q&A'],
     framing: {

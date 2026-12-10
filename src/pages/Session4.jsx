@@ -20,8 +20,8 @@ import { session4 as c } from '../data/session4'
      key) for every signed-in user. Waiting on Damien's OK.
    Gating by not rendering means ExerciseEmbed never fetches the lab JSON for
    non-admins. (The JSON/PDF are still static files — this hides, not secures.) */
-const REVEAL_DESCRIPTION = false // FLIP to true on Dec 8
-const REVEAL_LAB = false // FLIP to true when Damien OKs
+const REVEAL_DESCRIPTION = true // opened to all signed-in users (Dec 10)
+const REVEAL_LAB = true // Damien approved (Dec 10)
 
 const session = getSession('session-4')
 

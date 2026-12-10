@@ -72,14 +72,15 @@ export const sessionOverviews = {
     exercises: toExercises(session3),
   },
   // Open Hours Q&A. `exercises` is deliberately empty: the SLA lab is
-  // admin-only (session4.lab, not exercise1) and must not appear publicly —
-  // not even by name: no SLA / lab / Homework 4 wording in this block.
+  // kept as session4.lab (not exercise1), so the overview lists it as a topic
+  // rather than an exercise card. Approved for all signed-in users Dec 10.
   'session-4': {
     tagline: session4.tagline,
     objectives: null,
     topics: [
       'Live Q&A with Penny and Damien',
       'Questions from Sessions 1–3',
+      'Homework 4: the SLA Scenario Lab',
     ],
     exercises: [],
   },
