@@ -239,11 +239,11 @@ export const articles = [
   {
     slug: 'next-hire-ai-engineer',
     title: 'Should your accounting firm’s next hire be an AI engineer?',
-    excerpt: 'When we hired Swati at MoneyPenny, she came in with a degree in AI and no accounting background. One of the first things she did was sit with Kokila and watch what happened when a…',
+    excerpt: 'When we hired Swathi at MoneyPenny, she came in with a degree in AI and no accounting background. One of the first things she did was sit with Kokila and watch what happened when a…',
     blocks: [
-      { t: 'p', s: 'When we hired Swati at MoneyPenny, she came in with a degree in AI and no accounting background. One of the first things she did was sit with Kokila and watch what happened when a duplicate transaction showed up in the general ledger.' },
-      { t: 'p', s: 'Kokila was moving between three screens to check where the entries had come from and work out which one to keep. Swati came back the next day with a tool that brought the possible duplicate, the memo, the source and the audit trail together. Kokila could see the information she needed to make the call in one place.' },
-      { t: 'p', s: 'Penny and I talked about this on It’s Not Just the Numbers. The part I keep coming back to is that Swati found the problem by sitting next to the person doing the work. I wonder whether that job would ever have made it onto a project brief. When you’ve been clicking through the same screens for years, it’s easy to think of it as just how the work gets done.' },
+      { t: 'p', s: 'When we hired Swathi at MoneyPenny, she came in with a degree in AI and no accounting background. One of the first things she did was sit with Kokila and watch what happened when a duplicate transaction showed up in the general ledger.' },
+      { t: 'p', s: 'Kokila was moving between three screens to check where the entries had come from and work out which one to keep. Swathi came back the next day with a tool that brought the possible duplicate, the memo, the source and the audit trail together. Kokila could see the information she needed to make the call in one place.' },
+      { t: 'p', s: 'Penny and I talked about this on It’s Not Just the Numbers. The part I keep coming back to is that Swathi found the problem by sitting next to the person doing the work. I wonder whether that job would ever have made it onto a project brief. When you’ve been clicking through the same screens for years, it’s easy to think of it as just how the work gets done.' },
       { t: 'h2', s: 'Work out where the team is losing time' },
       { t: 'p', s: 'When a firm is busy, another accountant feels like the obvious hire. Sometimes that’s exactly what you need. Before you write the job ad, spend some time watching what your existing team does between the bits that require accounting expertise.' },
       { t: 'p', s: 'Where are people copying something from one system into another? What do they have to look up before they can make a decision? Which parts of the job can they do only because someone showed them a workaround two years ago?' },
